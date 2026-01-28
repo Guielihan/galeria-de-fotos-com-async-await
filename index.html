@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeria - GoDevs</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Galeria de Fotos</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel" aria-live="polite">
+      <div id="loader" class="loader" role="status" aria-label="Carregando imagens">
+        <span class="spinner"></span>
+        <span class="loader-text">Carregando imagens...</span>
+      </div>
+
+      <div id="error" class="error hidden" role="alert">
+        Ops! Não foi possível carregar as imagens. Tente novamente em instantes.
+      </div>
+
+      <section id="gallery" class="gallery hidden" aria-label="Galeria de fotos">
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

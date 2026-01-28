@@ -1,0 +1,29 @@
+﻿{
+  "images": [
+    {
+      "name": "WhatsApp",
+      "file": "assets/icons/whatsapp.svg",
+      "description": "Logo oficial do WhatsApp"
+    },
+    {
+      "name": "Telegram",
+      "file": "assets/icons/telegram.svg",
+      "description": "Logo oficial do Telegram"
+    },
+    {
+      "name": "Discord",
+      "file": "assets/icons/discord.svg",
+      "description": "Logo oficial do Discord"
+    },
+    {
+      "name": "Google Meet",
+      "file": "assets/icons/meet.svg",
+      "description": "Logo oficial do Google Meet"
+    },
+    {
+      "name": "Instagram",
+      "file": "assets/icons/instagram.svg",
+      "description": "Logo oficial do Instagram"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+﻿.site-header {
+  padding: 40px 0 30px;
+  text-align: center;
+}
+
+.site-header h1 {
+  font-size: clamp(2rem, 3vw, 3rem);
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
+.site-header p {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.panel {
+  background: var(--panel);
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  min-height: 400px;
+  display: grid;
+  place-items: center;
+}
+
+.site-footer {
+  margin-top: auto;
+  padding: 26px 0 40px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}

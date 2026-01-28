@@ -1,0 +1,30 @@
+﻿:root {
+  --bg: #0e1116;
+  --panel: #010612;
+  --text: #e9eef5;
+  --muted: #a5b1c2;
+  --accent: #4dd0e1;
+  --accent-strong: #00acc1;
+  --error: #ff7b7b;
+  --shadow: 0 14px 40px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", "Trebuchet MS", sans-serif;
+  background: radial-gradient(circle at top, #121b2e 0%, #020817 55%, #01040a 100%);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+}
